@@ -50,4 +50,5 @@ Contributions are welcome! You can add new anime data, improve recommendations, 
 ## Created by Justin Tutu
 imeisha weeu
 # demo 
-[Watch HoloMind Demo](./media/holomind_demo.mp4)
+
+[HoloMind Demo Video](https://www.dropbox.com/scl/fi/rz9njymitjr2shis922mt/README.md-anime-chat-bot-WSL_-Ubuntu-22.04-Visual-Studio-Code-2025-08-30-23-07-04.mp4?rlkey=89drml1ed3v46gm8aa94w8gde&st=d9c45leq&dl=0)
