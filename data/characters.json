@@ -1,0 +1,24 @@
+{
+  "characters": [
+    {
+      "id": 1,
+      "name": "Naruto Uzumaki",
+      "anime_id": 1
+    },
+    {
+      "id": 2,
+      "name": "Eren Yeager",
+      "anime_id": 2
+    },
+    {
+      "id": 3,
+      "name": "Mikasa Ackerman",
+      "anime_id": 2
+    },
+    {
+      "id": 4,
+      "name": "Ayanokoji Kiyotaka",
+      "anime_id": 3
+    }
+  ]
+}

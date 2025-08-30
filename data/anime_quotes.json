@@ -1,0 +1,21 @@
+{
+  "animes": [
+    { "id": 1, "title": "Naruto", "description": "A story about a young ninja, Naruto Uzumaki, striving to become Hokage." },
+    { "id": 2, "title": "Attack on Titan", "description": "Humans fight against giant humanoid Titans to survive." },
+    { "id": 3, "title": "Classroom of the Elite", "description": "A story of a mysterious and cunning student, Ayanokoji Kiyotaka, in an elite school." }
+  ],
+  "characters": [
+    { "id": 1, "name": "Naruto Uzumaki", "anime_id": 1 },
+    { "id": 2, "name": "Eren Yeager", "anime_id": 2 },
+    { "id": 3, "name": "Mikasa Ackerman", "anime_id": 2 },
+    { "id": 4, "name": "Ayanokoji Kiyotaka", "anime_id": 3 }
+  ],
+  "quotes": [
+    { "id": 1, "text": "I never go back on my word, that's my nindo!", "character_id": 1 },
+    { "id": 2, "text": "Believe it!", "character_id": 1 },
+    { "id": 3, "text": "If you win, you live. If you lose, you die. If you don’t fight, you can’t win!", "character_id": 2 },
+    { "id": 4, "text": "This world is cruel, but it’s also very beautiful.", "character_id": 2 },
+    { "id": 5, "text": "People are equal before the law. But that is the only time they are equal.", "character_id": 4 },
+    { "id": 6, "text": "Talent is fiction, equality is a lie. The strong will always trample the weak.", "character_id": 4 }
+  ]
+}
